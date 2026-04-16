@@ -1,0 +1,61 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #111;
+    color: white;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+}
+
+section {
+    margin: 40px 0;
+}
+
+.choice-grid {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.choice {
+    position: relative;
+    border: 3px solid transparent;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.choice img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* Selected item */
+.choice.selected {
+    border: 3px solid blue;
+    transform: scale(1.05);
+}
+
+/* Dimmed others */
+.choice.dimmed {
+    opacity: 0.6;
+}
+
+/* Result Box */
+#result-box {
+    display: none;
+    margin: 40px auto;
+    padding: 20px;
+    width: 60%;
+    background-color: #222;
+    border: 2px solid blue;
+    border-radius: 10px;
+}
+
+#result-title {
+    color: red;
+    margin-bottom: 10px;
+}
